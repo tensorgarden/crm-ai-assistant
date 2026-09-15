@@ -709,6 +709,22 @@ describe("CRM AI Assistant — demo data integrity", () => {
     }
   });
 
+  it("refreshes scores after rep feedback is recorded", () => {
+    const feedbackLeads = demoLeads.filter(lead => lead.repFeedback !== null);
+    expect(feedbackLeads.length, "No leads have rep feedback for calibration coverage").toBeGreaterThanOrEqual(1);
+
+    for (const lead of feedbackLeads) {
+      const feedback = lead.repFeedback;
+      expect(feedback).not.toBeNull();
+      if (!feedback) continue;
+
+      expect(
+        Date.parse(lead.aiScoreLastUpdatedAt),
+        `Lead ${lead.id} score was not refreshed after rep feedback`
+      ).toBeGreaterThanOrEqual(Date.parse(feedback.createdAt));
+    }
+  });
+
   it("at least one lead has rep feedback demonstrating the closed-loop feature", () => {
     const feedbackLeads = demoLeads.filter(l => l.repFeedback !== null);
     expect(feedbackLeads.length, "No leads have rep feedback — closed-loop override is not demonstrated").toBeGreaterThanOrEqual(1);

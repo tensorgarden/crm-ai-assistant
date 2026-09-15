@@ -133,7 +133,7 @@ export const demoLeads: Lead[] = [
     status: "qualified",
     aiScore: 87,
     aiScoreConfidence: "medium",
-    aiScoreLastUpdatedAt: "2026-06-08T11:00:00Z",
+    aiScoreLastUpdatedAt: "2026-06-09T09:20:00Z",
     aiScoreFactors: [
       { label: "Enterprise healthcare deal ($126K)", impact: "positive", category: "firmographic", weight: 35 },
       { label: "Event-sourced — warm inbound signal", impact: "positive", category: "intent", weight: 20 },
@@ -298,7 +298,7 @@ export const demoLeads: Lead[] = [
     status: "new",
     aiScore: 64,
     aiScoreConfidence: "low",
-    aiScoreLastUpdatedAt: "2026-06-09T08:30:00Z",
+    aiScoreLastUpdatedAt: "2026-06-10T08:00:00Z",
     aiScoreFactors: [
       { label: "COO title — decision-maker", impact: "positive", category: "firmographic", weight: 22 },
       { label: "Manufacturing vertical fit", impact: "positive", category: "firmographic", weight: 16 },
@@ -362,7 +362,7 @@ export const demoLeads: Lead[] = [
     status: "proposal",
     aiScore: 91,
     aiScoreConfidence: "high",
-    aiScoreLastUpdatedAt: "2026-06-08T16:15:00Z",
+    aiScoreLastUpdatedAt: "2026-06-08T17:05:00Z",
     aiScoreFactors: [
       { label: "Largest deal value ($210K)", impact: "positive", category: "firmographic", weight: 35 },
       { label: "Enterprise partner referral", impact: "positive", category: "intent", weight: 25 },
